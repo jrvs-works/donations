@@ -25,10 +25,13 @@ bot and repo follows it; dev.kith.town's kit (`@kithtown/ui`'s
 1. **Every site footer**: a small "Tip jar" link (mug icon + words) at the
    start of the stamps row, in the footer's own ink. It adds no height:
    it sits on a row that already exists, no taller than a link.
-2. **About pages**: one short block with one button, in the site's own
-   look. The words are below.
-3. **jrvs.works**: one line and the two buttons under the About Jrvs bio.
-4. **Discord bots**: one line at the end of the help/about reply.
+2. **About pages**, where a site has one (salvageunion.io and duality.town
+   today): one short block with one button, in the site's own look. The
+   words are below. A site without an about page doesn't grow one for this.
+3. **alxjrvs.com's projects section** (jrvs.works redirects there): one
+   line and the two buttons. It's edited in the site's CMS, by hand.
+4. **Discord bots**: one line at the end of the help/about reply, where a
+   bot has one (RANDSUM's `/help`). Roll cards never carry it.
 5. **Public GitHub repos**: `.github/FUNDING.yml` (`github: alxjrvs` and
    `ko_fi: C3Z82382ZC`), which lights up GitHub's Sponsor button.
 
@@ -62,7 +65,7 @@ In Jrvs's voice: casual, wry, honest. Facts never bend for a joke.
   > not, genuinely no hard feelings.
 
   Button: `Tip jar on Ko-fi`
-- **jrvs.works**:
+- **alxjrvs.com projects**:
   > All of these tools are free. If one of them made your game night
   > better, the tip jar's right here.
 
